@@ -1,0 +1,6 @@
+{
+  "name": "TriageDesk — Hospital Triage & NEWS2 Learning Prototype",
+  "description": "Educational hospital triage queue sorting adult patients (16+, non-pregnant) into five Manchester Triage colour levels using fixed NEWS2 and warning-sign rules with Gemini AI next-check suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

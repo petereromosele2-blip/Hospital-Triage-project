@@ -1,0 +1,21 @@
+code,age,sex,complaint,rr,spo2,sbp,pulse,temp,oxygen,new_confusion,signs,expected_colour
+P001,67,M,Collapsed at reception,6,84,70,38,35.4,yes,yes,unresponsive,Red
+P002,24,F,Swollen tongue and wheeze after eating nuts,28,90,85,128,36.8,no,no,anaphylaxis,Red
+P003,72,F,Face drooping and slurred speech,18,96,165,88,36.7,no,no,stroke,Red
+P004,35,M,"Deep cut to leg, bleeding heavily",22,97,95,118,36.4,no,no,bleeding,Red
+P005,81,M,Fever and new confusion,26,91,88,132,39.4,no,yes,sepsis,Red
+P006,19,F,Fitting on arrival,,,,,,no,no,fitting,Red
+P007,58,M,Crushing chest pain,20,96,145,104,36.9,no,no,chestpain,Orange
+P008,44,F,"Asthma, struggling to speak",24,93,125,108,37,no,no,breathing,Orange
+P009,29,M,Took too many tablets,12,96,112,88,36.5,no,no,overdose,Orange
+P010,63,F,"Diabetic, sweating and muddled",18,97,130,96,36.2,no,no,hypo,Orange
+P011,50,M,"Fell from ladder, vomiting",16,98,138,80,36.8,no,no,headinjury,Orange
+P012,33,F,Scald to arm and face,20,98,122,98,37.1,no,no,burn,Orange
+P013,47,M,Back pain after lifting,16,98,128,78,36.8,no,no,pain,Yellow
+P014,26,F,Fever and sore throat,18,97,118,88,38.4,no,no,,Yellow
+P015,70,M,"Cough, slightly short of breath",21,95,132,86,37.6,no,no,,Yellow
+P016,39,F,Twisted ankle,16,99,120,76,36.7,no,no,,Green
+P017,22,M,Small cut on finger,14,99,118,70,36.6,no,no,,Green
+P018,55,F,Itchy dry skin for a month,15,98,124,72,36.5,no,no,minor,Blue
+P019,31,M,Knee ache for several weeks,14,98,122,68,36.8,no,no,minor,Blue
+P020,60,F,"Feels unwell, observations not yet taken",,,,,,no,no,,Needs vital signs
